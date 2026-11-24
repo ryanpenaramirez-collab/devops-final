@@ -1,0 +1,30 @@
+name: estudiante21
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: est21_db
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - est21_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: .
+    container_name: est21_api
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "${API_PORT}:5000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  est21_pgdata:
+    name: est21_pgdata
