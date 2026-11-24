@@ -1,0 +1,13 @@
+===== Monitoreo 2026-11-24 02:59:25 =====
+API: responde OK
+--- Estado de contenedores ---
+NAMES       STATUS                    PORTS
+est21_api   Up 17 minutes (healthy)   0.0.0.0:8021->5000/tcp, [::]:8021->5000/tcp
+est21_db    Up 18 minutes (healthy)   5432/tcp
+--- Ultimos logs de est21_api ---
+{"fecha": "2026-11-24T02:57:37+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 25.61, "ip": "127.0.0.1"}
+{"fecha": "2026-11-24T02:58:08+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 21.55, "ip": "127.0.0.1"}
+{"fecha": "2026-11-24T02:58:48+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 48.04, "ip": "127.0.0.1"}
+{"fecha": "2026-11-24T02:59:21+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 54.1, "ip": "127.0.0.1"}
+{"fecha": "2026-11-24T02:59:25+00:00", "nivel": "INFO", "mensaje": "peticion", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 16.0, "ip": "172.28.0.1"}
+
